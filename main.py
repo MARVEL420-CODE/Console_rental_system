@@ -78,5 +78,3 @@ if __name__ == "__main__":
     main()
 
 
-
-print("hey hi hello nice to meeet you man")
