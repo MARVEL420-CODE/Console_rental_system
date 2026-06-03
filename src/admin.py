@@ -20,3 +20,4 @@ class Admin:
             print(f"ID: {vid}, Type: {details['type']}, Brand: {details['brand']}, Rent: {details['rent_price']}, Status: {status}")
  
 
+print("nice")
